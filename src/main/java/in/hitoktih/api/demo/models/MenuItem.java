@@ -6,7 +6,7 @@ public class MenuItem {
     private String name;
     private String description;
     private double price;
-
+    //ADD MENU ITEM//
     public MenuItem() {
     }
 
